@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Regis IRAKOZE</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="home.html" class="logo">Regis IRAKOZE</a>
+            <ul class="nav-menu">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Section -->
+    <main class="main-content">
+        <section class="page-section white">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Professional Summary</h3>
+                        <p>I am a passionate web developer with expertise in modern technologies and a keen eye for design. With years of experience in creating responsive and user-friendly applications, I strive to deliver high-quality solutions that meet client needs and exceed expectations.</p>
+                        <p>My approach combines technical proficiency with creative problem-solving, ensuring that every project is both functional and visually appealing.</p>
+                        <p>I believe in continuous learning and staying up-to-date with the latest industry trends and technologies to provide the best possible solutions for my clients.</p>
+                    </div>
+                    <div class="resume-preview">
+                        <h3>Experience Highlights</h3>
+                        <ul>
+                           <!-- <li><strong>Senior Developer</strong> - Tech Company (2020-Present)</li> -->
+                            <li><strong>Frontend Developer</strong> - Digital Agency (2024-Present)</li>
+                            <li><strong>Junior Developer</strong> - Startup (2020-2023)</li>
+                        </ul>
+                        <h3>Education</h3>
+                        <ul>
+                            <li><strong>Computer Science Degree</strong> - University (2025)</li>
+                            <li><strong>Web Development Certification</strong> - Online Course (2025)</li>
+                        </ul>
+                        <div style="margin-top: 20px;">
+                            <a href="portfolio.html" class="btn">View My Work</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p>&copy; 2025 Regis IRAKOZE. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenu = document.querySelector('.mobile-menu');
+        const navMenu = document.querySelector('.nav-menu');
+
+        mobileMenu.addEventListener('click', function() {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

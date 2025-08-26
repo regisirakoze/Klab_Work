@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Regis IRAKOZE</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="home.html" class="logo">Regis IRAKOZE</a>
+            <ul class="nav-menu">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Portfolio Section -->
+    <main class="main-content">
+        <section class="page-section white">
+            <div class="container">
+                <h2 class="section-title">My Portfolio</h2>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">E-Commerce Platform</div>
+                        <div class="portfolio-overlay">
+                            <i class="fas fa-external-link-alt" style="font-size: 2rem;"></i>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>E-Commerce Platform</h3>
+                            <p>Full-stack e-commerce solution with React and Node.js, featuring user authentication, payment processing, and inventory management.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">Task Management App</div>
+                        <div class="portfolio-overlay">
+                            <i class="fas fa-external-link-alt" style="font-size: 2rem;"></i>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Task Management App</h3>
+                            <p>Collaborative task management application with real-time updates, team collaboration features, and progress tracking.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">Weather Dashboard</div>
+                        <div class="portfolio-overlay">
+                            <i class="fas fa-external-link-alt" style="font-size: 2rem;"></i>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Weather Dashboard</h3>
+                            <p>Interactive weather application with data visualization, location-based forecasts, and historical weather data analysis.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">Portfolio Website</div>
+                        <div class="portfolio-overlay">
+                            <i class="fas fa-external-link-alt" style="font-size: 2rem;"></i>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Portfolio Website</h3>
+                            <p>Responsive portfolio website with modern design, smooth animations, and optimized performance across all devices.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">Blog Platform</div>
+                        <div class="portfolio-overlay">
+                            <i class="fas fa-external-link-alt" style="font-size: 2rem;"></i>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Blog Platform</h3>
+                            <p>Content management system with rich text editor, user roles, comment system, and SEO optimization features.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">Mobile Banking App</div>
+                        <div class="portfolio-overlay">
+                            <i class="fas fa-external-link-alt" style="font-size: 2rem;"></i>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Mobile Banking App</h3>
+                            <p>Secure mobile banking application built with React Native, featuring biometric authentication and real-time transactions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p>&copy; 2025 Regis IRAKOZE. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenu = document.querySelector('.mobile-menu');
+        const navMenu = document.querySelector('.nav-menu');
+
+        mobileMenu.addEventListener('click', function() {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
+
+
+
+
+   <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="home.html" class="logo">Regis IRAKOZE</a>
+            <ul class="nav-menu">
+                <li><a href="home.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
